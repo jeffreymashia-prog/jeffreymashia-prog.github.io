@@ -11,6 +11,7 @@
   width: auto;  /* Prevents stretching */
   display: block;
   transition: filter 0.3s ease;
+
 }
 
 /* Default (Light Mode): Hide dark logo */
