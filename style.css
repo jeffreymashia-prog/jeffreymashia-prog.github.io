@@ -5,6 +5,30 @@
   --accent: #2563eb;
   --border: #e5e7eb;
 }
+/* Dark Mode Active: Swap visibility */
+.logo {
+  height: 120px; /* Keeps navbar slim */
+  width: auto;  /* Prevents stretching */
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+/* Default (Light Mode): Hide dark logo */
+.logo-dark {
+  display: none;
+}
+
+/* Dark Mode Active: Swap visibility */
+body.dark-mode .logo-light {
+  display: none;
+}
+
+body.dark-mode .logo-dark {
+  display: block;
+
+  
+}
+
 
 body.dark-mode {
   --bg-color: #111827;
@@ -33,7 +57,7 @@ header {
   padding: 1rem 2rem;
 }
 
-nav {
+navbar {
   max-width: 960px;
   margin: 0 auto;
   display: flex;
@@ -41,20 +65,20 @@ nav {
   align-items: center;
 }
 
-nav ul {
+navbar ul {
   list-style: none;
   display: flex;
   gap: 1.5rem;
   align-items: center;
 }
 
-nav a {
+navbar a {
   text-decoration: none;
   color: var(--text-color);
   font-weight: 500;
 }
 
-nav a:hover {
+navbar a:hover {
   color: var(--accent);
 }
 
@@ -66,6 +90,8 @@ nav a:hover {
   border-radius: 6px;
   cursor: pointer;
 }
+
+
 
 main {
   max-width: 960px;
